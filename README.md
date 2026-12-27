@@ -1,5 +1,11 @@
 ![Banner image](https://raw.githubusercontent.com/n8n-io/n8n/master/assets/readme-banner.jpg)
 
+<div align="center" dir="ltr">
+
+**English** · [فارسی](docs/readme/fa.md) · [Deutsch](docs/readme/de.md) · [العربية](docs/readme/ar.md) · [Español](docs/readme/es.md) · [Français](docs/readme/fr.md) · [日本語](docs/readme/ja.md) · [Português (Brasil)](docs/readme/pt-BR.md) · [Русский](docs/readme/ru.md) · [Türkçe](docs/readme/tr.md) · [简体中文](docs/readme/zh-CN.md)
+
+</div>
+
 # n8n – The Platform for AI Agents and Workflow Automation
 
 Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the [cloud](https://app.n8n.cloud/login), and connect to 1500+ integrations. AI automation you can trust with real work, from prototype to production.

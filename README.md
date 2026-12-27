@@ -68,6 +68,15 @@ Additional information about the license model can be found in the [docs](https:
 
 Found a bug 🐛 or have a feature idea ✨? Check our [Contributing Guide](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md) for a setup guide & best practices.
 
+### Send a pull request to this fork
+
+1. [Fork this repository](https://github.com/mohamadkheiry/n8n/fork) or use your existing fork.
+2. Create a branch from `master` in `mohamadkheiry/n8n`. Make and test your changes, then push the branch to your fork.
+3. [Open the comparison page](https://github.com/mohamadkheiry/n8n/compare/master...master?expand=1). Select **compare across forks** if needed. Check that **base repository** is `mohamadkheiry/n8n` and **base** is `master`. Select your fork under **head repository** and your branch under **compare**.
+4. Click **Create pull request**. Describe the change and how you tested it, then submit the request.
+
+[View pull requests for this fork](https://github.com/mohamadkheiry/n8n/pulls)
+
 ## Join the Team
 
 Want to shape the future of automation? Check out our [job posts](https://n8n.io/careers) and join our team!

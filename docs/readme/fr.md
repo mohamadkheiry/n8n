@@ -68,6 +68,15 @@ Pour en savoir plus sur le modèle de licence, consultez la [documentation](http
 
 Vous avez trouvé un bug 🐛 ou vous avez une idée de fonctionnalité ✨ ? Consultez notre [guide de contribution](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md) pour configurer votre environnement de développement et découvrir les bonnes pratiques du projet.
 
+### Proposer une modification à ce fork
+
+1. [Créez un fork de ce dépôt](https://github.com/mohamadkheiry/n8n/fork) ou utilisez votre fork existant.
+2. Créez une branche à partir de la branche `master` de `mohamadkheiry/n8n`. Apportez vos modifications et testez-les, puis poussez la branche vers votre fork.
+3. [Ouvrez la page de comparaison](https://github.com/mohamadkheiry/n8n/compare/master...master?expand=1) et sélectionnez **compare across forks** si nécessaire. Choisissez `mohamadkheiry/n8n` dans **base repository**, `master` dans **base**, votre fork dans **head repository** et votre branche dans **compare**.
+4. Cliquez sur **Create pull request**, décrivez la modification et les tests effectués, puis envoyez la demande.
+
+[Voir les pull requests de ce fork](https://github.com/mohamadkheiry/n8n/pulls)
+
 ## Rejoignez l’équipe
 
 Vous souhaitez façonner l’avenir de l’automatisation ? Consultez nos [offres d’emploi](https://n8n.io/careers) et rejoignez notre équipe !

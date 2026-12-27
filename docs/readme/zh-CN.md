@@ -68,6 +68,15 @@ n8n 采用 [fair-code](https://faircode.io) 模式，依据 [Sustainable Use Lic
 
 发现了错误 🐛，或是对新功能有想法 ✨？请查看[贡献指南](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md)，了解如何搭建开发环境以及有哪些最佳实践。
 
+### 向本仓库提交拉取请求
+
+1. [派生此仓库](https://github.com/mohamadkheiry/n8n/fork)，或使用已有的 fork。
+2. 从 `mohamadkheiry/n8n` 的 `master` 分支创建新分支，完成修改并测试，然后将新分支推送到你的 fork。
+3. [打开比较页面](https://github.com/mohamadkheiry/n8n/compare/master...master?expand=1)，如有需要，选择 **compare across forks**。将 **base repository** 设为 `mohamadkheiry/n8n`，将 **base** 设为 `master`，将 **head repository** 设为你的 fork，将 **compare** 设为你的新分支。
+4. 点击 **Create pull request**，说明修改内容和测试方法，然后提交。
+
+[查看本仓库的拉取请求](https://github.com/mohamadkheiry/n8n/pulls)
+
 ## 加入团队
 
 想和我们一起塑造自动化的未来？欢迎查看[招聘职位](https://n8n.io/careers)，加入我们的团队！

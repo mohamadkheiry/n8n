@@ -77,6 +77,15 @@ docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n
 
 باگی پیدا کرده‌اید یا ایده‌ای برای قابلیتی تازه دارید؟ [راهنمای مشارکت](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md) مراحل راه‌اندازی محیط توسعه و روش‌های پیشنهادی برای مشارکت را توضیح می‌دهد.
 
+### ارسال پول‌ریکوئست به این پروژه
+
+1. [یک نسخه از مخزن در حساب خودتان بسازید](https://github.com/mohamadkheiry/n8n/fork). اگر از قبل فورک دارید، از همان استفاده کنید.
+2. از شاخهٔ `master` در `mohamadkheiry/n8n` یک شاخهٔ تازه بسازید. تغییراتتان را انجام دهید، تست کنید و شاخه را به فورک خودتان بفرستید.
+3. [صفحهٔ مقایسه را باز کنید](https://github.com/mohamadkheiry/n8n/compare/master...master?expand=1) و در صورت نیاز **compare across forks** را بزنید. مطمئن شوید که مقصد در **base repository** برابر `mohamadkheiry/n8n` و در **base** برابر `master` است. در **head repository** فورک خودتان و در **compare** شاخه‌ای را که ساخته‌اید انتخاب کنید.
+4. روی **Create pull request** بزنید. توضیح دهید چه چیزی را تغییر داده‌اید و چطور آن را تست کرده‌اید. سپس درخواست را ارسال کنید.
+
+[مشاهدهٔ پول‌ریکوئست‌های این پروژه](https://github.com/mohamadkheiry/n8n/pulls)
+
 ## به تیم ما بپیوندید
 
 دوست دارید در ساخت آیندهٔ خودکارسازی سهمی داشته باشید؟ [فرصت‌های شغلی n8n](https://n8n.io/careers) را ببینید و به تیم ما بپیوندید.

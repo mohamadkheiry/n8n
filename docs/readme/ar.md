@@ -77,6 +77,15 @@ docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n
 
 هل وجدت خللًا أو لديك فكرة لميزة جديدة؟ راجع [دليل المساهمة](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md) للتعرّف على خطوات إعداد بيئة التطوير وأفضل الممارسات.
 
+### إرسال طلب دمج إلى هذا المشروع
+
+1. [أنشئ نسخة من المستودع في حسابك](https://github.com/mohamadkheiry/n8n/fork) أو استخدم نسختك الحالية.
+2. أنشئ فرعًا جديدًا من فرع `master` في `mohamadkheiry/n8n`. أدخل التغييرات واختبرها، ثم ارفع الفرع إلى نسختك من المستودع.
+3. [افتح صفحة المقارنة](https://github.com/mohamadkheiry/n8n/compare/master...master?expand=1) واختر **compare across forks** عند الحاجة. تأكّد من أن **base repository** هو `mohamadkheiry/n8n` وأن **base** هو `master`. اختر نسختك في **head repository** وفرعك الجديد في **compare**.
+4. اضغط على **Create pull request** واشرح ما غيّرته وكيف اختبرته، ثم أرسل الطلب.
+
+[عرض طلبات الدمج لهذا المشروع](https://github.com/mohamadkheiry/n8n/pulls)
+
 ## انضم إلى الفريق
 
 هل تودّ المساهمة في رسم مستقبل الأتمتة؟ اطّلع على [فرص العمل المتاحة](https://n8n.io/careers) وانضم إلى فريقنا.

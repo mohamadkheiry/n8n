@@ -68,6 +68,15 @@ n8n は [fair-code](https://faircode.io) モデルを採用し、[Sustainable Us
 
 バグを見つけた方 🐛 や新機能のアイデアをお持ちの方 ✨ は、[コントリビューションガイド](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md)をご覧ください。開発環境のセットアップ手順やベストプラクティスをまとめています。
 
+### このリポジトリにプルリクエストを送る
+
+1. [このリポジトリをフォークする](https://github.com/mohamadkheiry/n8n/fork)か、既存のフォークを使います。
+2. `mohamadkheiry/n8n` の `master` からブランチを作成します。変更を加えてテストしたら、そのブランチを自分のフォークにプッシュします。
+3. [比較ページを開き](https://github.com/mohamadkheiry/n8n/compare/master...master?expand=1)、必要に応じて **compare across forks** を選択します。**base repository** に `mohamadkheiry/n8n`、**base** に `master`、**head repository** に自分のフォーク、**compare** に作成したブランチを指定します。
+4. **Create pull request** をクリックし、変更内容とテスト方法を記入してから送信します。
+
+[このリポジトリのプルリクエストを見る](https://github.com/mohamadkheiry/n8n/pulls)
+
 ## チームに加わる
 
 自動化の未来を一緒につくりませんか？ぜひ[募集中の職種](https://n8n.io/careers)をご覧ください。皆さんのご応募をお待ちしています！

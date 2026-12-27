@@ -68,6 +68,15 @@ Lisans modeli hakkında daha fazla bilgiyi [belgelerde](https://docs.n8n.io/n8n-
 
 Bir hata mı buldunuz 🐛 ya da yeni bir özellik fikriniz mi var ✨? Geliştirme ortamını nasıl kuracağınızı ve önerilen uygulamaları öğrenmek için [katkıda bulunma kılavuzumuza](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md) göz atın.
 
+### Bu projeye pull request gönderme
+
+1. [Bu depoyu çatallayın](https://github.com/mohamadkheiry/n8n/fork) veya mevcut çatalınızı kullanın.
+2. `mohamadkheiry/n8n` deposunun `master` dalından yeni bir dal oluşturun. Değişikliklerinizi yapıp test edin, ardından dalı kendi çatalınıza gönderin.
+3. [Karşılaştırma sayfasını açın](https://github.com/mohamadkheiry/n8n/compare/master...master?expand=1) ve gerekirse **compare across forks** seçeneğine tıklayın. **base repository** alanında `mohamadkheiry/n8n` deposunu, **base** alanında `master` dalını, **head repository** alanında kendi çatalınızı ve **compare** alanında kendi dalınızı seçin.
+4. **Create pull request** düğmesine tıklayın, değişikliği ve nasıl test ettiğinizi açıklayın, ardından isteği gönderin.
+
+[Bu projeye gönderilen pull request’leri görüntüleyin](https://github.com/mohamadkheiry/n8n/pulls)
+
 ## Ekibimize katılın
 
 Otomasyonun geleceğine yön vermek ister misiniz? [İş ilanlarımıza](https://n8n.io/careers) göz atın ve ekibimize katılın!
